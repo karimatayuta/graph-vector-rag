@@ -1,0 +1,64 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+wheels/
+*.egg-info
+*.egg
+.installed.cfg
+
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+.env.local
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+htmlcov/
+.hypothesis/
+
+# Neo4j local data
+neo4j_data/
+
+# Project-specific cache and data
+data/cache/
+model_cache/
+embeddings/
+logs/
+*.log
+
+# Serena MCP server
+.serena/
+
+# Claude Code
+.claude/*
+!.claude/skills/
+
+# OS
+.DS_Store
+Thumbs.db
+
+data/
+
+.plan/
+
+src/prompts/
